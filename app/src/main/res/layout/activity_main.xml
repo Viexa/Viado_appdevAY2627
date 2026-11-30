@@ -10,12 +10,12 @@
         android:id="@+id/tvHeaderLab"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Computer - Workstation Readiness"
-        android:textSize="28sp"
+        android:text="CompLab 2 - Workstation Readiness"
+        android:textSize="20sp"
         android:textStyle="bold"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <!-- RelativeLayout banner showing active station summary -->
     <RelativeLayout
@@ -32,20 +32,19 @@
             android:id="@+id/tvStationCode"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_centerHorizontal="true"
-            android:text="PC-07 • Android Studio 50K"
+            android:layout_alignParentStart="true"
+            android:text="PC-07 - Android Studio SDK"
             android:textSize="16sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvStationStatus"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_centerInParent="true"
-            android:layout_below="@id/tvStationCode"
-            android:text="Online"
-            android:textColor="#4CAF50"
-            android:textStyle="bold"/>
+            android:layout_alignParentEnd="true"
+            android:text="Needs Check"
+            android:textColor="#B26A00"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvStationSpec"
@@ -53,8 +52,7 @@
             android:layout_height="wrap_content"
             android:layout_below="@id/tvStationStatus"
             android:layout_marginTop="6dp"
-            android:text="Intel i7 16GB RAM - Emulator KVM - USB Port Checked"/>
-
+            android:text="16GB RAM - Emulator KVM - USB Port Checked" />
     </RelativeLayout>
 
     <!-- LinearLayout for action buttons -->
@@ -75,7 +73,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginEnd="6dp"
-            android:text="Inspect"/>
+            android:text="Inspect" />
 
         <Button
             android:id="@+id/btnShareReport"
@@ -83,7 +81,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginStart="6dp"
-            android:text="Share Status"/>
+            android:text="Share Status" />
 
     </LinearLayout>
 
