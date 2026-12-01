@@ -17,7 +17,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- RelativeLayout banner showing active station summary -->
     <RelativeLayout
         android:id="@+id/rlFeaturedStation"
         android:layout_width="0dp"
@@ -55,7 +54,18 @@
             android:text="16GB RAM - Emulator KVM - USB Port Checked" />
     </RelativeLayout>
 
-    <!-- LinearLayout for action buttons -->
+    <!-- Switch Station Button -->
+    <Button
+        android:id="@+id/btnSwitchStation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Switch Station: PC-07"
+        app:layout_constraintTop_toBottomOf="@id/rlFeaturedStation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Action Buttons -->
     <LinearLayout
         android:id="@+id/llActions"
         android:layout_width="0dp"
@@ -63,7 +73,7 @@
         android:layout_marginTop="16dp"
         android:orientation="horizontal"
         android:weightSum="2"
-        app:layout_constraintTop_toBottomOf="@id/rlFeaturedStation"
+        app:layout_constraintTop_toBottomOf="@id/btnSwitchStation"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
@@ -84,5 +94,15 @@
             android:text="Share Status" />
 
     </LinearLayout>
+
+    <Button
+        android:id="@+id/btnContactMaintenance"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Contact Maintenance"
+        app:layout_constraintTop_toBottomOf="@id/llActions"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

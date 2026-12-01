@@ -49,8 +49,7 @@ public class StationDetailActivity extends AppCompatActivity {
 
             Intent reply = new Intent();
             reply.putExtra(MainActivity.EXTRA_STATUS, selectedStatus);
-            reply.putExtra(MainActivity.EXTRA_ISSUE_NOTE,
-                    updatedNote.isEmpty() ? "No issues reported" : updatedNote);
+            reply.putExtra(MainActivity.EXTRA_ISSUE_NOTE, updatedNote.isEmpty() ? "No issues reported" : updatedNote);
             setResult(RESULT_OK, reply);
             finish();
         });
